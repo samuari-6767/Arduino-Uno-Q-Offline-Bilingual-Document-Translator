@@ -1,0 +1,21 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+
+# Backup & runtime artifacts
+*.bak
+*.log
+vocab_history.csv
+linux/vocab_history.csv
+hand_landmarker.task
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
